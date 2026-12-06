@@ -5,6 +5,7 @@
 // that line to entry.txt exactly as written, with nothing added and nothing
 // cut. Output is byte-identical on every run: the same constant, no clock,
 // no random input, no environment dependence beyond the output directory.
+// Banjo was chosen because the name itself is an instrument — it fits a cat whose purr keeps musical time with the spin cycle.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
